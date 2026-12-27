@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "raisekit": {
+      "type": "http",
+      "url": "https://raisekit.co/api/mcp"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "raisekit",
+  "displayName": "RaiseKit: Find Investors",
+  "version": "0.2.0",
+  "description": "Fundraising CRM for founders: find investors, keep your pipeline current, prep meetings and draft follow-ups you approve.",
+  "author": {
+    "name": "RaiseKit",
+    "url": "https://raisekit.co"
+  },
+  "homepage": "https://raisekit.co/mcp",
+  "license": "ISC",
+  "icon": "./icon.png",
+  "documentationUrl": "https://raisekit.co/mcp",
+  "privacyPolicyUrl": "https://raisekit.co/privacy",
+  "termsOfServiceUrl": "https://raisekit.co/terms"
+}
