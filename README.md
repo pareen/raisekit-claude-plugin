@@ -13,7 +13,7 @@ RaiseKit is a fundraising CRM for founders raising a round, with a directory of 
 
 ## Requirements
 
-- A RaiseKit account (raisekit.co).
+- Free to install and connect. You need a [RaiseKit](https://raisekit.co) account. The free account has usage limits, and term-sheet review needs a paid plan.
 - For the Gmail and Calendar steps, your own Gmail and Google Calendar connectors in Claude. They are optional.
 
 ## What it reads, writes and sends
